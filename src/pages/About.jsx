@@ -12,18 +12,32 @@ function About() {
                     I am a dedicated Computer Engineering student at ESPRIT, passionate about software development and creating impactful digital solutions.
                     With a strong foundation in both web and mobile technologies, I strive to build intuitive and efficient applications.
                 </p>
-                <div className="cv-actions">
+                {/* <div className="cv-actions">
                     <a href={cvEn} download="Tesnim_Satouri_CV_EN.pdf" className="btn btn-primary">
                         Download CV (English)
                     </a>
                     <a href={cvFr} download="Tesnim_Satouri_CV_FR.pdf" className="btn btn-outline">
                         Télécharger CV (Français)
                     </a>
-                </div>
+                </div> */}
             </div>
 
             <h3 className="section-subtitle">Experience</h3>
             <div className="experience-list">
+                <div className="experience-card glass-card">
+                    <div className="exp-header">
+                        <h4>End-of-Studies Intern - Full Stack Development</h4>
+                        <span className="exp-date">February 2026 – Present</span>
+                    </div>
+                    <h5 className="exp-company">BNP Paribas SA, Montreuil</h5>
+                    <ul className="exp-tasks">
+                        <li>Designing and developing web applications using Spring Boot and Angular.</li>
+                        <li>Improving code quality and maintainability through code reviews.</li>
+                        <li>Implementing data anonymization mechanisms for GDPR compliance.</li>
+                        <li>Collaborating in an Agile environment using GitLab and PostgreSQL.</li>
+                    </ul>
+                </div>
+
                 <div className="experience-card glass-card">
                     <div className="exp-header">
                         <h4>Full Stack Web and Mobile Development Intern</h4>
