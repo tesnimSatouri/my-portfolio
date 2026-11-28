@@ -7,12 +7,12 @@ function Contact() {
             <div className="contact-container text-center">
                 <div className="contact-info glass-card" style={{ padding: "3rem", margin: "0 auto", maxWidth: "800px" }}>
                     <p className="contact-text">
-                        I'm currently a Trainee at BNP Paribas Sa , Paris, France. I'm also a final year student at ESPRIT University, Tunisia.
+                        I am a Computer Engineering graduate with excellent honors from ESPRIT , Tunisia
                     </p>
                     <div className="contact-details">
                         <p><strong>Email:</strong> <a href="mailto:tesnim.satouri@esprit.tn">tesnim.satouri@esprit.tn</a></p>
                         <p><strong>Phone:</strong> +216 52007944</p>
-                        <p><strong>CurrentLocation:</strong> Paris, France</p>
+                        <p><strong>CurrentLocation:</strong>Tunisia</p>
                     </div>
 
                     <div className="social-links-large" style={{ justifyContent: "center" }}>
