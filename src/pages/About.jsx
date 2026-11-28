@@ -9,8 +9,20 @@ function About() {
 
             <div className="about-intro glass-card">
                 <p>
-                    I am a dedicated Computer Engineering student at ESPRIT, passionate about software development and creating impactful digital solutions.
-                    With a strong foundation in both web and mobile technologies, I strive to build intuitive and efficient applications.
+                           I am a Computer Engineering graduate from ESPRIT, 
+                passionate about software engineering, full-stack development, 
+                and building scalable digital solutions.
+        
+                With professional experience at BNP Paribas, I have contributed 
+                to the development and evolution of enterprise applications, 
+                working across front-end and back-end technologies while gaining 
+                hands-on experience in software architecture, REST APIs, 
+                and data management.
+        
+                My technical interests include Java, Spring Boot, Angular, 
+                React, DevOps, and Artificial Intelligence. I enjoy tackling 
+                technical challenges, continuously expanding my skills, 
+                and turning ideas into practical solutions.
                 </p>
                 {/* <div className="cv-actions">
                     <a href={cvEn} download="Tesnim_Satouri_CV_EN.pdf" className="btn btn-primary">
@@ -27,7 +39,7 @@ function About() {
                 <div className="experience-card glass-card">
                     <div className="exp-header">
                         <h4>End-of-Studies Intern - Full Stack Development</h4>
-                        <span className="exp-date">February 2026 – Present</span>
+                        <span className="exp-date">February 2026 – July 2026</span>
                     </div>
                     <h5 className="exp-company">BNP Paribas SA, Montreuil</h5>
                     <ul className="exp-tasks">
@@ -71,7 +83,7 @@ function About() {
                 <div className="edu-item">
                     <div className="edu-header">
                         <h4>Computer Engineering</h4>
-                        <span className="edu-date">September 2023 – Present</span>
+                        <span className="edu-date">September 2023 – October 2026</span>
                     </div>
                     <p>Ecole Supérieure Privée d'Ingénierie et de Technologie (ESPRIT), Tunis, Tunisia</p>
                 </div>
