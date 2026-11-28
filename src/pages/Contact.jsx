@@ -10,7 +10,7 @@ function Contact() {
                         I am a Computer Engineering graduate with excellent honors from ESPRIT , Tunisia
                     </p>
                     <div className="contact-details">
-                        <p><strong>Email:</strong> <a href="mailto:tesnim.satouri@esprit.tn">tesnimesat@gmail.com</a></p>
+                        <p><strong>Email:</strong> <a href="mailto:tesnimesat@gmail.com">tesnimesat@gmail.com</a></p>
                         <p><strong>Phone:</strong> +216 52007944</p>
                         <p><strong>CurrentLocation:</strong>Tunisia</p>
                     </div>
